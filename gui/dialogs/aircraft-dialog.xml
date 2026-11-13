@@ -342,6 +342,14 @@
                 <halign>left</halign>
                 <label>Show Cabin Thermometer</label>
                 <property>/sim/model/c172p/cabin-temp-visible</property>
+                <live>true</live>
+                <binding>
+                    <command>dialog-apply</command>
+                </binding>
+            </checkbox>
+
+            <checkbox>
+                <halign>left</halign>
                 <label>Show Instrument Tooltips</label>
                 <property>/sim/model/c172p/tooltip-informations</property>
                 <live>true</live>
