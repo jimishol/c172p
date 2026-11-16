@@ -340,8 +340,8 @@
 
             <checkbox>
                 <halign>left</halign>
-                <label>Show Instrument Tooltips</label>
-                <property>/sim/model/c172p/tooltip-informations</property>
+                <label>Hide Instrument Tooltips</label>
+                <property>/sim/model/c172p/hide-tooltip-informations</property>
                 <live>true</live>
                 <binding>
                     <command>dialog-apply</command>

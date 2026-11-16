@@ -140,8 +140,10 @@
         <hovered>
             <binding>
                 <condition>
-                    <property>/sim/model/c172p/tooltip-informations</property>
-                </condition>
+                <not>
+                    <property>/sim/model/c172p/hide-tooltip-informations</property>
+                </not>
+            </condition>
                 <command>set-tooltip</command>
                 <tooltip-id>magnetcompass</tooltip-id>
                 <label>Magnetic heading: %3d</label>
