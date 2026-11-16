@@ -84,6 +84,7 @@
         <drag-scale-px>4</drag-scale-px>
         <shift-repeat type="int">5</shift-repeat>
         <hovered>
+            <!-- Detailed readout when hide-tooltip-informations is FALSE -->
             <binding>
                 <condition>
                     <not>
@@ -95,6 +96,16 @@
                 <mapping>heading</mapping>
                 <label>Heading Bug: %3.0f</label>
                 <property>autopilot/settings/heading-bug-deg</property>
+            </binding>
+
+            <!-- Name-only simple label when hide-tooltip-informations is TRUE -->
+            <binding>
+                <condition>
+                    <property>/sim/model/c172p/hide-tooltip-informations</property>
+                </condition>
+                <command>set-tooltip</command>
+                <tooltip-id>heading-bug</tooltip-id>
+                <label>Heading Bug</label>
             </binding>
         </hovered>
     </animation>
@@ -268,6 +279,7 @@
         <drag-scale-px>4</drag-scale-px>
 
         <hovered>
+            <!-- Detailed readout with value and caged status when hide-tooltip-informations is FALSE -->
             <binding>
                 <condition>
                     <not>
@@ -287,6 +299,16 @@
                     }
                     return returnString;
                 </script>
+            </binding>
+
+            <!-- Name-only simple label when hide-tooltip-informations is TRUE -->
+            <binding>
+                <condition>
+                    <property>/sim/model/c172p/hide-tooltip-informations</property>
+                </condition>
+                <command>set-tooltip</command>
+                <tooltip-id>heading-offset</tooltip-id>
+                <label>Heading Indicator</label>
             </binding>
         </hovered>
    </animation>
