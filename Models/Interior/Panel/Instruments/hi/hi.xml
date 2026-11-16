@@ -86,7 +86,9 @@
         <hovered>
             <binding>
                 <condition>
-                    <property>/sim/mouse/tooltips-enabled</property>
+                    <not>
+                        <property>/sim/model/c172p/hide-tooltip-informations</property>
+                    </not>
                 </condition>
                 <command>set-tooltip</command>
                 <tooltip-id>heading-bug</tooltip-id>
@@ -268,7 +270,9 @@
         <hovered>
             <binding>
                 <condition>
-                    <property>/sim/mouse/tooltips-enabled</property>
+                    <not>
+                        <property>/sim/model/c172p/hide-tooltip-informations</property>
+                    </not>
                 </condition>
                 <command>set-tooltip</command>
                 <tooltip-id>heading-offset</tooltip-id>
