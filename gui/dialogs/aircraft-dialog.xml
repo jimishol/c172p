@@ -340,7 +340,7 @@
 
             <checkbox>
                 <halign>left</halign>
-                <label>Hide Instrument Tooltips</label>
+                <label>Hide Instrument Tooltip Values</label>
                 <property>/sim/model/c172p/hide-tooltip-informations</property>
                 <live>true</live>
                 <binding>
