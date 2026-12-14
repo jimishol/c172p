@@ -8,6 +8,17 @@
 [![Downloads](https://img.shields.io/sourceforge/dw/flightgear.svg)](https://sourceforge.net/projects/flightgear/)
 ![Contributors](https://img.shields.io/github/contributors/c172p-team/c172p.svg)
 
+> **About this Branch**
+>
+> The `combined-fixes` branch combines the changes proposed in:
+>
+> - PR #1596 (https://github.com/c172p-team/c172p/pull/1596): Improved on-ground tailwind behaviour, reducing premature tail drop under moderate tailwind conditions. (Always active)
+> - PR #1614 (https://github.com/c172p-team/c172p/pull/1614): Optional cabin temperature gauge beside the radio stack.
+> - PR #1615 (https://github.com/c172p-team/c172p/pull/1615): Optional setting to hide live numeric telemetry values in instrument tooltips while preserving static control labels.
+>
+> This branch is provided as a convenience integration branch for users who wish to use or test all three changes together before they are merged upstream.
+---
+
 c172p (detailed)
 ================
 
